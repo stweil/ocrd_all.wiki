@@ -19,3 +19,13 @@
 
     Filesystem      Size  Used Avail Use% Mounted on
     rootfs          689G  520G  169G  76% /
+
+    # Building all OCR-D tools takes from 20 minutes (modern fast desktop PC) to 60 minutes (older desktop PC).
+    make all
+
+    du -hsc ../ocrd_all/
+    5.1G    ../ocrd_all/
+    5.1G    total
+
+    Filesystem      Size  Used Avail Use% Mounted on
+    rootfs          689G  526G  163G  77% /
