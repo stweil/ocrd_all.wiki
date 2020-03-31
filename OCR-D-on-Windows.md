@@ -56,14 +56,18 @@ The `sudo` commands which are used for the installation require that password.
 The installation uses OCR-D/ocrd_all and is basically the same
 as on a native Linux distribution. Start with these commands from the shell:
 
-    # Required installation.
+    # Update the package list and upgrade the installed packages.
+    sudo apt update
+    sudo apt upgrade
+
+    # Install required packages.
     sudo apt install --no-install-recommends ca-certificates git make
 
     # Optional installation for Tesseract training tools, suggested.
     sudo apt install libpango1.0-dev
 
     # Clean the package cache to save disk space.
-    apt clean
+    sudo apt clean
 
 Then get OCR-D/ocrd_all, install more required packages
 and build the OCR-D tools. Here are the necessary commands:
@@ -80,7 +84,7 @@ and build the OCR-D tools. Here are the necessary commands:
     # This installation can take about 20 minutes.
     sudo make deps-ubuntu
     # Clean the package cache to save disk space.
-    apt clean
+    sudo apt clean
 
     # Build the OCR-D tools.
     # This takes from 20 minutes (modern fast desktop PC) to 60 minutes (older desktop PC).
